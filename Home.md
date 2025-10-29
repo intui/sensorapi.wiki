@@ -6,3 +6,5 @@ Welcome to the sensorapi wiki!
 ## [TimescaleDB](TimescaleDB)
 ## GraphQL
 ## FastAPI
+
+# [Aspects-of-energy-management](Aspects-of-energy-management)
